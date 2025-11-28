@@ -146,20 +146,6 @@ def draw_image_with_text(x1: int, y1: int, x2: int, y2: int, text_to_add: str, o
     print(f"CALLED: draw_image_with_text({x1}, {y1}, {x2}, {y2}, '{text_to_add}') -> Image saved to {output_path}")
     return f"Image with rectangle and text '{text_to_add}' saved to: {output_path}"
 
-# --- ASSIGNMENT 2: GMAIL MOCK TOOL ---
-
-@mcp.tool()
-def send_email(recipient: str, subject: str, body: str) -> str:
-    """MOCK TOOL: Sends an email to the specified recipient. Requires a configured Gmail MCP or API client."""
-    
-    if "@" not in recipient:
-        return "Error: Invalid recipient address."
-        
-    print(f"CALLED: send_email(recipient='{recipient}', subject='{subject}')")
-    
-    # Mocking the success output for demonstration
-    return f"Successfully queued MOCK email to {recipient} with subject: '{subject}'. LLM has executed the tool call."
-
 # --- START SERVER ---
 
 if __name__ == "__main__":
